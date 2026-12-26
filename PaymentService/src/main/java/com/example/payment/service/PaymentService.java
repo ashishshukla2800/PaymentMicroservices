@@ -290,7 +290,7 @@ public List<PaymentStatusHistoryResponse> getPaymentStatusHistory(
     List<PaymentStatusHistory> historyList =
             paymentHistoryRepository
                    //.findByPayment_PaymentId(paymentId);                //no fix order
-                     .findByPayment_PaymentIdOrderByChangedAt(paymentId);//fixed order 
+                     .findByPayment_PaymentIdOrderByChangedAtAsc(paymentId);//fixed order 
 
     // Step 3: Convert Entity list into Response DTO list
     List<PaymentStatusHistoryResponse> responseList =

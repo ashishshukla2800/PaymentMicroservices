@@ -22,7 +22,7 @@ public interface PaymentStatusHistoryRepository extends JpaRepository<PaymentSta
 */
 	
 //	History records ka ordering.
-	List<PaymentStatusHistory> findByPayment_PaymentIdOrderByChangedAt(String PaymentId);//Oldest history first
+	List<PaymentStatusHistory> findByPayment_PaymentIdOrderByChangedAtAsc(String PaymentId);//Oldest history first
 
 }
 

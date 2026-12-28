@@ -9,6 +9,12 @@ public class PaymentStatusUpdateRequest {
 	@NotNull(message = "Payment status is required")
 	private PaymentStatus status;
 	
+	public PaymentStatusUpdateRequest() {}
+	
+	public PaymentStatusUpdateRequest(PaymentStatus status) {
+		this.status = status;
+	}
+
 	public PaymentStatus getStatus() {
 		return status;
 	}

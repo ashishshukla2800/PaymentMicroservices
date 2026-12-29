@@ -11,7 +11,11 @@ public class PaymentPatchRequest {
     )
     private BigDecimal amount;
 
-    public PaymentPatchRequest() {      //Optional
+    public PaymentPatchRequest() {      
+    }
+    
+    public PaymentPatchRequest(BigDecimal amount) {
+    	this.amount = amount;
     }
 
     public BigDecimal getAmount() {
